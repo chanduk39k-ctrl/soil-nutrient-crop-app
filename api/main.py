@@ -261,3 +261,12 @@ if FRONTEND_DIST.exists():
     @app.get("/")
     def serve_spa_index():
         return FileResponse(FRONTEND_DIST / "index.html")
+else:
+    @app.get("/")
+    def root_status() -> dict[str, Any]:
+        return {
+            "status": "ok",
+            "service": "soil-nutrient-crop-api",
+            "health": "/api/health",
+            "docs": "/docs",
+        }

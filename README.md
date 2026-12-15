@@ -1,3 +1,13 @@
+---
+title: Soil Nutrient Crop API
+emoji: 🌱
+colorFrom: green
+colorTo: emerald
+sdk: docker
+app_port: 8000
+pinned: false
+---
+
 # Soil-Nutrient-Aware Machine Learning Framework for Intelligent Crop Recommendation
 
 A full-stack, leakage-free machine learning and OCR/PDF soil-report analysis web application built with **FastAPI**, **scikit-learn**, **PyPDF / Windows & RapidOCR / Tesseract**, and **React + Vite + Tailwind CSS**.
