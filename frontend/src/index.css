@@ -1,0 +1,16 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  input[type="range"] {
+    accent-color: #18392B;
+  }
+}
+
+.lab-grid-bg {
+  background-image:
+    linear-gradient(to right, rgba(24, 57, 43, 0.035) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(24, 57, 43, 0.035) 1px, transparent 1px);
+  background-size: 28px 28px;
+}

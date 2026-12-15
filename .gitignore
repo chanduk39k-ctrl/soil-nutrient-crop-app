@@ -1,0 +1,25 @@
+# Python environments & caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# Trained binary model artifacts & uploaded user datasets
+artifacts/models/*.joblib
+artifacts/evaluation_report.json
+data/uploads/
+
+# Frontend dependencies & build outputs
+frontend/node_modules/
+frontend/dist/
+.netlify/
+
+# Logs, OS & editor artifacts
+*.log
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
